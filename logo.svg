@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#101418"/>
+  <!-- D con contraste: asta y serifas finas, panza gruesa -->
+  <path fill="#ffd84a" fill-rule="evenodd" d="
+    M86 84 H262 C392 84 456 166 456 256 C456 346 392 428 262 428 H86 V410 H118 V102 H86 Z
+    M160 118 V394 H250 C350 394 404 334 404 256 C404 178 350 118 250 118 Z"/>
+  <!-- líneas de velocidad -->
+  <g stroke="#ffd84a" stroke-linecap="round" stroke-width="7" opacity=".9">
+    <line x1="176" y1="200" x2="214" y2="200"/>
+    <line x1="170" y1="226" x2="226" y2="226"/>
+    <line x1="182" y1="252" x2="214" y2="252"/>
+  </g>
+  <!-- ciclista esprintando de pie -->
+  <g fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="222" cy="322" r="36" stroke-width="7"/>
+    <circle cx="330" cy="322" r="36" stroke-width="7"/>
+    <path d="M222 322 L270 324 L314 268 L252 268 Z M252 268 L270 324 M314 268 L330 322" stroke-width="7"/>
+    <path d="M314 268 l10 -2 q8 0 8 9 v8" stroke-width="7"/>
+    <path d="M246 262 h18" stroke-width="7"/>
+    <!-- piernas -->
+    <path d="M276 228 L304 268 L288 318" stroke-width="15"/>
+    <path d="M276 228 L258 280 L254 336" stroke-width="15" opacity=".75"/>
+    <!-- tronco y brazo -->
+    <path d="M276 228 L326 208" stroke-width="22"/>
+    <path d="M326 212 L344 242 L332 274" stroke-width="12"/>
+  </g>
+  <circle cx="350" cy="200" r="15" fill="#ffffff"/>
+  <path d="M334 196 q14 -22 34 -6 l8 7 z" fill="#ffd84a"/>
+</svg>
